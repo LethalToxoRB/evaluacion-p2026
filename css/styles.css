@@ -1,3 +1,121 @@
+html{
+  box-sizing: border-box;
+  font-size: 67.5%;
+}
+
 body {
   font-family: Arial, Helvetica, sans-serif;
+  font-size: 1.6rem;
+}
+
+.background {
+  font-weight: 100;
+  font-style: normal;
+  font-size: 1.6rem;
+  height: 60rem;
+  background-image: url(.../img/banner.png);
+  background-size: cover;
+  position: center;
+  background-attachment: fixed;
+}
+
+.contenedor {
+  width: 120rem;
+  margin: 0 auto;
+}
+
+.navbar {
+  background-color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+}
+
+.nav-brand {
+  display: flex;
+  color: white;
+  text-decoration: none;
+  font-size: 23rem;
+}
+
+
+.nav-items {
+  display: flex;
+  text-align: center;
+
+}
+
+.nav-items li a {
+  color: #003366;
+  text-decoration: none;
+  margin: 2rem;
+  font-weight: bold;
+  
+}
+
+.img {
+  max-width: 25%;
+}
+
+.header {
+  display: flex;
+  padding: 3rem;
+  justify-content: center;
+  
+}
+
+.quienes-somos {
+  display: flex;
+  padding: 1rem;
+  gap: 1rem;
+  text-align: left;
+  flex-direction: column;
+}
+
+.servicios {
+  width: 50%;
+  margin-bottom: 5px;
+  margin-top: 5px;
+
+
+}
+.servicios h3 {
+  color: #FFAA00;
+  font-weight: bold;
+  font-size: 1rem;
+}
+
+.servicios h2 {
+  color: #003366;
+  font-weight: bold;
+}
+
+.card-container {
+  display: flex;
+  gap: 2rem;
+  
+}
+
+.card {
+  display: flex;
+  border: 1px solid #D9D9D9;
+  flex-direction: column;
+  border-radius: 10px;
+  padding: 25px;
+}
+
+.card div {
+  display: flex;
+  background-color: #A3D9A5;
+  max-width: 50px;
+  height: 50px;
+  justify-content: center;
+  font-size: large;
+  align-items: center;
+  border-radius: 10px;
+  }
+
+.card h3 {
+  color: #003366;
 }
